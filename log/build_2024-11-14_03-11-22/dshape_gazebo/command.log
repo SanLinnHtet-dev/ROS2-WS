@@ -1,0 +1,6 @@
+Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/ros2_ws/src/dshape/dshape_gazebo -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/ros2_ws/install/dshape_gazebo
+Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/ros2_ws/src/dshape/dshape_gazebo -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/ros2_ws/install/dshape_gazebo
+Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/ros2_ws/build/dshape_gazebo -- -j8 -l8
+Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/ros2_ws/build/dshape_gazebo -- -j8 -l8
+Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/ros2_ws/build/dshape_gazebo
+Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/ros2_ws/build/dshape_gazebo

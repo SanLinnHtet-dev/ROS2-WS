@@ -1,0 +1,9 @@
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/uninstall.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/dshape_description_uninstall.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/test.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/edit_cache.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/rebuild_cache.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/list_install_components.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/install.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/install/local.dir
+/home/acer/ros2/ros2_ws/build/dshape_description/CMakeFiles/install/strip.dir

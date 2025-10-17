@@ -1,0 +1,9 @@
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/uninstall.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/dshape_gazebo_uninstall.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/test.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/edit_cache.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/rebuild_cache.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/list_install_components.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/install.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/install/local.dir
+/home/acer/ros2/ros2_ws/build/dshape_gazebo/CMakeFiles/install/strip.dir

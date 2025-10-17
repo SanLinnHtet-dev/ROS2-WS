@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000181] (-) JobUnselected: {'identifier': 'dshape_description'}
+[0.000208] (-) JobUnselected: {'identifier': 'dshape_gazebo'}
+[0.000227] (-) EventReactorShutdown: {}

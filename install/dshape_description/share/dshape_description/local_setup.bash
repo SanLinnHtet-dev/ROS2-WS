@@ -1,0 +1,1 @@
+/home/acer/ros2/ros2_ws/build/dshape_description/ament_cmake_environment_hooks/local_setup.bash

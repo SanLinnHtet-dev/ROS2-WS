@@ -1,0 +1,72 @@
+[0.007s] Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/ros2_ws/src/dshape/dshape_gazebo -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/ros2_ws/install/dshape_gazebo
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.088s] -- The CXX compiler identification is GNU 11.4.0
+[0.093s] -- Detecting C compiler ABI info
+[0.149s] -- Detecting C compiler ABI info - done
+[0.156s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.156s] -- Detecting C compile features
+[0.156s] -- Detecting C compile features - done
+[0.158s] -- Detecting CXX compiler ABI info
+[0.219s] -- Detecting CXX compiler ABI info - done
+[0.225s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.225s] -- Detecting CXX compile features
+[0.225s] -- Detecting CXX compile features - done
+[0.227s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.349s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.411s] -- Found gazebo_ros_pkgs: 3.7.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[0.412s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.443s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.447s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.453s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.461s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.472s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.502s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.504s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.579s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.600s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.633s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.640s] -- Looking for pthread.h
+[0.697s] -- Looking for pthread.h - found
+[0.698s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.764s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.765s] -- Found Threads: TRUE  
+[0.801s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.812s] -- Found tf2: 0.25.8 (/opt/ros/humble/share/tf2/cmake)
+[0.824s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.886s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.886s] -- Added test 'lint_cmake' to check CMake code style
+[0.887s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.889s] -- Added test 'xmllint' to check XML markup files
+[0.890s] -- Configuring done
+[0.894s] -- Generating done
+[0.895s] -- Build files have been written to: /home/acer/ros2/ros2_ws/build/dshape_gazebo
+[0.901s] Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/ros2_ws/src/dshape/dshape_gazebo -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/ros2_ws/install/dshape_gazebo
+[0.902s] Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/ros2_ws/build/dshape_gazebo -- -j8 -l8
+[0.940s] Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/ros2_ws/build/dshape_gazebo -- -j8 -l8
+[0.962s] Invoking command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/ros2_ws/build/dshape_gazebo
+[0.968s] -- Install configuration: ""
+[0.968s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//config
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//config/gazebo_params.yaml
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//config/twist_mux.yaml
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//launch
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//launch/dshape.launch.py
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//launch/controller_spawner.launch.py
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//rviz2
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//rviz2/default.rviz
+[0.969s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo//rviz2/display.rviz
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/ament_index/resource_index/package_run_dependencies/dshape_gazebo
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/ament_index/resource_index/parent_prefix_path/dshape_gazebo
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/environment/ament_prefix_path.sh
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/environment/ament_prefix_path.dsv
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/environment/path.sh
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/environment/path.dsv
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/local_setup.bash
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/local_setup.sh
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/local_setup.zsh
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/local_setup.dsv
+[0.970s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/package.dsv
+[0.971s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/ament_index/resource_index/packages/dshape_gazebo
+[0.971s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/cmake/dshape_gazeboConfig.cmake
+[0.971s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/cmake/dshape_gazeboConfig-version.cmake
+[0.971s] -- Installing: /home/acer/ros2/ros2_ws/install/dshape_gazebo/share/dshape_gazebo/package.xml
+[0.972s] Invoked command in '/home/acer/ros2/ros2_ws/build/dshape_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/ros2_ws/build/dshape_gazebo
